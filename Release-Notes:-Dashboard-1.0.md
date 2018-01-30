@@ -1,7 +1,7 @@
 # CI Status Dashboard v1.0.0 Release Notes 
 
 ### Overview: 
-The CI Status Dashboard (cncf.ci) displays the interoperability of active CNCF projects, for any commit on stable and HEAD, for all supported cloud providers.
+The CI Status Dashboard [cncf.ci] displays the interoperability of active CNCF projects, for any commit on stable and HEAD, for all supported cloud providers.
 
 ### Release Date: 
 * Friday, January 26th, 2018 
