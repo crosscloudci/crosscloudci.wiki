@@ -50,7 +50,7 @@ The [CNCF Cross-cloud Dashboard](http://cncf.ci/#/) displays the interoperabilit
 * Enable https on [cncf.ci](http://cncf.ci/#/)
 * Add link to [GitHub repo](https://github.com/crosscloudci/crosscloudci) on [cncf.ci](http://cncf.ci/#/)
 
-### Roadmap: 
+### What's Next: 
 * CI Dashboard v1.0.1
   * Release v2.1.1 of CI System
   * Start supporting ONAP on K8s running on AWS, Azure, GCE, GKE, Packet
