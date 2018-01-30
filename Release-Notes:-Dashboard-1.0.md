@@ -1,7 +1,7 @@
 # CI Status Dashboard v1.0.0 Release Notes 
 
 ### Overview: 
-The CI Status Dashboard [cncf.ci](cncf.ci) displays the interoperability of active CNCF projects, for any commit on stable and HEAD, for all supported cloud providers.
+The CI Status Dashboard [cncf.ci](http://cncf.ci/#/) displays the interoperability of active CNCF projects, for any commit on stable and HEAD, for all supported cloud providers.
 
 ### Release Date: 
 * Friday, January 26th, 2018 
@@ -50,9 +50,9 @@ The CI Status Dashboard [cncf.ci](cncf.ci) displays the interoperability of acti
 * CoreDNS upstream breaking change in commit 449bb1a
 * Kubernetes master provisioning to GKE has been running after more than 7 hours
 * README and FAQ to be updated
-* Enable https on [cncf.ci](cncf.ci)
-* Transfer ownership of domain name [cncf.ci](cncf.ci) to LF
-* Add link to [GitHub repo](https://github.com/crosscloudci/crosscloudci) on [cncf.ci](cncf.ci)
+* Enable https on [cncf.ci](http://cncf.ci/#/)
+* Transfer ownership of domain name [cncf.ci](http://cncf.ci/#/) to LF
+* Add link to [GitHub repo](https://github.com/crosscloudci/crosscloudci) on [cncf.ci](http://cncf.ci/#/)
 
 ### Roadmap: 
 * CI Dashboard v1.0.1
@@ -65,6 +65,6 @@ The CI Status Dashboard [cncf.ci](cncf.ci) displays the interoperability of acti
   * Support OpenStack
 
 ### Release Notes Prepared by:                
-* Denver Williams denver@debian.nz
-* Lucina Stricko lucina@vulk.coop
-* Taylor Carpenter taylor@vulk.coop
+* Denver Williams [denver@debian.nz](mailto:denver@debian.nz)
+* Lucina Stricko [lucina@vulk.coop](mailto:lucina@vulk.coop)
+* Taylor Carpenter [taylor@vulk.coop](mailto:taylor@vulk.coop)
