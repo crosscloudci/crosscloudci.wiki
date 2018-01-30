@@ -20,16 +20,16 @@ The CI Status Dashboard (cncf.ci) displays the interoperability of active CNCF p
 * Dashboard Backend API integration with v2.1.0 CI System
 * Integration tests
 * Support for CNCF Projects
-1.       * Kubernetes
-1.       * Prometheus
-1.       * CoreDNS
-1.       * Linkerd
+  * Kubernetes
+  * Prometheus
+  * CoreDNS
+  * Linkerd
 * Support for Cloud/Bare-Metal Providers
-1.       * AWS
-1.       * Azure
-1.       * GCE
-1.       * GKE
-1.       * Packet
+  * AWS
+  * Azure
+  * GCE
+  * GKE
+  * Packet
 
 ### Changes:
 * Updated Linkerd logo and display name
@@ -37,7 +37,7 @@ The CI Status Dashboard (cncf.ci) displays the interoperability of active CNCF p
 ### Try it out:
 * Click on Project name/logo to open project repo URL
 * Click on Build status badge to open CI system build job URL
-vClick on Release Name to open project’s GitHub commit URL
+* Click on Release Name to open project’s GitHub commit URL
 * Click on Deployment status badge to open “provisioning/app-deploy” job URL
 
 ### Give feedback: 
@@ -52,13 +52,13 @@ vClick on Release Name to open project’s GitHub commit URL
 
 ### Roadmap: 
 * CI Dashboard v1.0.1
-1.       * Release v2.1.1 of CI System
-1.       * Start supporting ONAP on K8s running on AWS, Azure, GCE, GKE, Packet
-1.       * Display ONAP on Dashboard Overview screen
-1.       * Prepare demo for Mobile World Congress before Feb. 23
+  * Release v2.1.1 of CI System
+  * Start supporting ONAP on K8s running on AWS, Azure, GCE, GKE, Packet
+  * Display ONAP on Dashboard Overview screen
+  * Prepare demo for Mobile World Congress before Feb. 23
 * Stretch goals: 
-1.       * Support IBM Cloud
-1.       * Support OpenStack
+  * Support IBM Cloud
+  * Support OpenStack
 
 ### Release Notes Prepared by:                
 * Denver Williams denver@debian.nz
