@@ -60,7 +60,3 @@ The [CNCF Cross-cloud Dashboard](http://cncf.ci/#/) displays the interoperabilit
   * Support IBM Cloud
   * Support OpenStack
 
-### Release Notes Prepared by:                
-* Denver Williams [denver@debian.nz](mailto:denver@debian.nz)
-* Lucina Stricko [lucina@vulk.coop](mailto:lucina@vulk.coop)
-* Taylor Carpenter [taylor@vulk.coop](mailto:taylor@vulk.coop)
