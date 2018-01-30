@@ -7,7 +7,7 @@ The [CNCF Cross-cloud Dashboard](http://cncf.ci/#/) displays the interoperabilit
 * Friday, January 26th, 2018 
 
 ### Status Dashboard Features:
-* Shows status of 3 stages of Cross-cloud CI System: Build, [Provision (cross-cloud)](https://github.com/crosscloudci/cross-cloud) and [App Deployments (cross-project)](https://github.com/crosscloudci/cross-project)
+* Shows status of 3 stages of Cross-cloud CI System: Build, [Cloud Provisioning (cross-cloud)](https://github.com/crosscloudci/cross-cloud) and [App Deployments (cross-project)](https://github.com/crosscloudci/cross-project)
 * Refreshes at 3:00 am Eastern every day
 * Supports dynamically adding/removing active clouds and projects  
 * Displays status of 4 active CNCF projects
@@ -16,7 +16,7 @@ The [CNCF Cross-cloud Dashboard](http://cncf.ci/#/) displays the interoperabilit
 * Backend API uses Elixir / Erlang
 
 ### Added: 
-* v2.1.0 CI System update - Build, Cloud Provisioning (Cross-cloud), App Deployment (Cross-project) pipelines
+* v2.1.0 CI System update - Build, [Cloud Provisioning (cross-cloud)](https://github.com/crosscloudci/cross-cloud), [App Deployments (cross-project)](https://github.com/crosscloudci/cross-project) pipelines
 * Dashboard Backend API integration with v2.1.0 CI System
 * Integration tests
 * Support for CNCF Projects
