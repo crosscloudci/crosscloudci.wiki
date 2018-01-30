@@ -46,12 +46,8 @@ The [CNCF Cross-cloud Dashboard](http://cncf.ci/#/) displays the interoperabilit
 * Follow the team on Twitter: [https://twitter.com/crosscloudci](https://twitter.com/crosscloudci)
 
 ### Known Issues with v.1.0.0: 
-* Google GCE network resources exceeded for Jan 30th 3am refresh
-* CoreDNS upstream breaking change in commit 449bb1a
-* Kubernetes master provisioning to GKE has been running after more than 7 hours
-* README and FAQ to be updated
+* README and FAQ to be updated on all repos
 * Enable https on [cncf.ci](http://cncf.ci/#/)
-* Transfer ownership of domain name [cncf.ci](http://cncf.ci/#/) to LF
 * Add link to [GitHub repo](https://github.com/crosscloudci/crosscloudci) on [cncf.ci](http://cncf.ci/#/)
 
 ### Roadmap: 
