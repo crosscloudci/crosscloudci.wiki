@@ -4,6 +4,8 @@
 
 The v0.2.0 release contains a comprehensive pipeline monolith which validates cross-project and cross-cloud interoperability by building any commit from master/stable, provisioning K8s to multiple clouds, deploying projects to the k8s clusters and running e2e tests.
 
+Tests results are visible in the Gitlab pipeline graph view.
+
 
 ### Release Date: 
 * August, 2017 
@@ -18,8 +20,7 @@ Overview of the pipeline:
 * Triggers K8s provisioning
 * Deploys a project, e2e tests, and runs those tests
 
-Results are shown in the GitLab Pipeline views
-
+Results are shown in the GitLab Pipeline graph view.
 
 ### Projects / Clouds supported:
 
