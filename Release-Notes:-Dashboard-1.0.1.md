@@ -23,6 +23,7 @@
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
 * Exceeded quota limits on Google Cloud result in red, failed badges for GCE and GKE deployments until quota is increased (in progress)
+* Kubernetes 1.8.1 is not the most recent version
 
 ### What's Next: 
 * CI Dashboard v1.0.2
