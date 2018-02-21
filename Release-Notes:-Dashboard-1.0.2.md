@@ -12,6 +12,7 @@
 ### Updates:
 * Enabled latest release for Kubernetes: 1.9.3
 * Enabled latest release for Prometheus: 2.1.0
+* Enabled latest release for CoreDNS: 1.0.5
 * Enabled latest release for Linkerd: 1.3.5
 
 ### How to Give Feedback: 
