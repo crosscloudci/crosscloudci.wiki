@@ -1,9 +1,9 @@
-# Cross-Cloud CI Dashboard v1.0.3 Release Notes 
+# Cross-Cloud CI Dashboard v1.1.0 Release Notes 
 
 ### Release Date: 
 * Friday, March 9th, 2018 
 
-### What's New in v1.0.3:
+### What's New in v1.1.0:
 * Added Fluentd v1.1.1 to projects
 * Added IBM Cloud to deployments
 
@@ -16,7 +16,7 @@
 * Follow the team on Twitter: [https://twitter.com/crosscloudci](https://twitter.com/crosscloudci)
 * Visit us at the CNCF Booth during #ONS2018 in Los Angeles (March 25-29)
 
-### Known Issues with v.1.0.3: 
+### Known Issues with v.1.1.0: 
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
 
