@@ -1,7 +1,7 @@
 # Cross-Cloud CI Dashboard v1.1.0 Release Notes 
 
 ### Release Date: 
-* Friday, March 9th, 2018 
+* Monday, March 12th, 2018 
 
 ### What's New in v1.1.0:
 * Added Fluentd v1.1.1 to projects
@@ -23,6 +23,7 @@
 ### What's Next: 
   * Add ONAP Integration 
   * Add OpenStack to providers
+  * Update release for Prometheus: v2.2.0
 
 
 
