@@ -1,7 +1,7 @@
 # Cross-Cloud CI Dashboard v1.2.0 Release Notes 
 
 ### Release Date: 
-* Friday, March 16th, 2018 
+* Thursday, March 15th, 2018 
 
 ### What's New in v1.2.0:
 * Added ONAP Integration 
