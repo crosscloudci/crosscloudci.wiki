@@ -6,7 +6,8 @@
 * Thursday, March 15th, 2018 
 
 ### What's New in v1.2.0:
-* Added ONAP Integration 
+* Added ONAP Project Integration 
+* Added OpenStack to deployments
 
 ### Updates:
 * Updated release for Prometheus: 2.2.0
@@ -22,7 +23,7 @@
 * Footer cuts off in landscape mode
 
 ### What's Next: 
-* Add OpenStack to deployments
+* TBD
 
 
 
