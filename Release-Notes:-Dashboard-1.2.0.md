@@ -10,7 +10,10 @@
 * Added OpenStack to deployments
 
 ### Updates:
+* Updated release for Kubernetes: 1.9.4
 * Updated release for Prometheus: 2.2.0
+* Updated release for CoreDNS: 1.1.0
+
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 2nd and 4th Tuesday at 8am Pacific [CNCF Public Calendar](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_o5avjlvt2cae9bq7a95emc4740%40group.calendar.google.com&ctz=America/Chicago) 
@@ -23,7 +26,8 @@
 * Footer cuts off in landscape mode
 
 ### What's Next: 
-* TBD
+* Add Oracle to deployments
+* Add CNI to projects
 
 
 
