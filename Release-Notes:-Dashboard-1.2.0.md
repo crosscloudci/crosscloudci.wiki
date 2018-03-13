@@ -1,6 +1,6 @@
 ## Upcoming Release:
 
-# Cross-Cloud CI Dashboard v1.2.0 Release Notes 
+# Cross-Cloud CI Dashboard v1.2.0 Release Notes for [cncf.ci](https://cncf.ci/#/)
 
 ### Release Date: 
 * Thursday, March 15th, 2018 
