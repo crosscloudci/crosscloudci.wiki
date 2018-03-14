@@ -6,8 +6,7 @@
 * TBD
 
 ### What's New in v1.3.0:
-* Added Oracle to dpeloyments 
-* Added CNI to projects
+* Added OpenStack to deployments
 
 ### Updates:
 * Updated release for (tbd)
@@ -23,7 +22,8 @@
 * Footer cuts off in landscape mode
 
 ### What's Next: 
-* TBD
+* Added Oracle to deployments 
+* Added CNI to projects
 
 
 
