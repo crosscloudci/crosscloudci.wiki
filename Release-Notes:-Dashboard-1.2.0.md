@@ -6,10 +6,13 @@
 * Thursday, March 15th, 2018 
 
 ### What's New in v1.2.0:
-* Added ONAP Project Integration 
+* Added ONAP SO Project Integration 
 
 ### Updates:
 * Updated release for Kubernetes: 1.9.4
+* Removed top banner for "Linux Foundation Projects"
+* Renamed "Bare Metal" to "Bare Metal (Packet)"
+* Adjusted front-end to support provider name wrapping
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 2nd and 4th Tuesday at 8am Pacific [CNCF Public Calendar](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_o5avjlvt2cae9bq7a95emc4740%40group.calendar.google.com&ctz=America/Chicago) 
@@ -22,7 +25,8 @@
 * Footer cuts off in landscape mode
 
 ### What's Next: 
-* Add Oracle to deployments
+* Add OpenStack to deployments
+* Oracle to deployments
 * Add CNI to projects
 
 
