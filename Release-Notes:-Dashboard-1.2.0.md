@@ -7,7 +7,6 @@
 
 ### What's New in v1.2.0:
 * Added ONAP Project Integration 
-* Added OpenStack to deployments
 
 ### Updates:
 * Updated release for Kubernetes: 1.9.4
