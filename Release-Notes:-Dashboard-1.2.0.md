@@ -11,8 +11,7 @@
 
 ### Updates:
 * Updated release for Kubernetes: 1.9.4
-* Updated release for Prometheus: 2.2.0
-* Updated release for CoreDNS: 1.1.0
+* Updated releases for CNCF Projects
 
 
 ### How to Give Feedback: 
