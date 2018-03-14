@@ -10,7 +10,7 @@
 
 ### Updates:
 * Updated release for Kubernetes: 1.9.4
-* Removed top banner for "Linux Foundation Projects"
+* Removed top banner
 * Renamed "Bare Metal" to "Bare Metal (Packet)"
 * Adjusted front-end to support provider name wrapping
 
@@ -26,7 +26,7 @@
 
 ### What's Next: 
 * Add OpenStack to deployments
-* Oracle to deployments
+* Add Oracle to deployments
 * Add CNI to projects
 
 
