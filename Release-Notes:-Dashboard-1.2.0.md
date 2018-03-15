@@ -21,13 +21,14 @@
 * Visit us at the CNCF Booth #22 during #ONS2018 in Los Angeles (March 25-29)
 
 ### Known Issues with v.1.2.0: 
+* Need to update ONAP integration to support change in container tags for nightly release
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
 
 ### What's Next: 
 * Add OpenStack to deployments
 * Add Oracle to deployments
-* Add CNI to projects
+* Add Envoy to projects
 
 
 
