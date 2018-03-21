@@ -20,7 +20,8 @@
 ### Known Issues with v.1.3.0: 
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
-* ONAP head commit is failing builds and deployments
+* [ONAP head commit is failing builds and deployments](https://github.com/crosscloudci/crosscloudci/issues/40)
+* [Fluentd v1.1.1 is failing builds and deployments](https://github.com/crosscloudci/crosscloudci/issues/41)
 
 ### What's Next: 
 * Attend CI/CD Community face-to-face workshop in Los Angeles (March 24-25)
@@ -32,7 +33,5 @@
 * Update Kubernetes release version
 * Update Fluentd release version
 * Begin automation of project release updates (new feature)
-
-
 
 
