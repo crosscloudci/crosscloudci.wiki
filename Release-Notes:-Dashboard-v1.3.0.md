@@ -1,15 +1,13 @@
-## Upcoming Release:
-
 # Cross-Cloud CI Dashboard v1.3.0 Release Notes 
 
 ### Release Date: 
-* TBD
+* Tuesday, March 20th, 2018
 
 ### What's New in v1.3.0:
 * Added OpenStack to deployments
 
 ### Updates:
-* Updated release for (tbd)
+* Frontend adjustments to provider name alignment
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 2nd and 4th Tuesday at 8am Pacific [CNCF Public Calendar](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_o5avjlvt2cae9bq7a95emc4740%40group.calendar.google.com&ctz=America/Chicago) 
@@ -20,10 +18,18 @@
 ### Known Issues with v.1.3.0: 
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
+* ONAP head commit is failing builds and deployments
 
 ### What's Next: 
-* Added Oracle to deployments 
-* Added CNI to projects
+* Attend CI/CD Community face-to-face workshop in Los Angeles (March 24-25)
+* Present Cross-cloud CI demo at the CNCF Booth #22 during #ONS2018 in Los Angeles (March 26-29)
+
+### After ONS2018:
+* Add Oracle to deployments (new cloud)
+* Add Envoy to projects (new project)
+* Update Kubernetes release version
+* Update Fluentd release version
+* Begin automation of project release updates (new feature)
 
 
 
