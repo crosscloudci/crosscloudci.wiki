@@ -1,5 +1,5 @@
-# Title format: 
-# [DATE, MM-DD-YYY] [release_type] [project_name] fails on [name_of_failing_stage] on [provider_name]
+## Title format: 
+## [DATE, MM-DD-YYY] [release_type] [project_name] fails on [name_of_failing_stage] on [provider_name]
 
 ## Problem:
 - [release_type] [project_name] fails on [name_of_failing_stage] on [provider_name]
