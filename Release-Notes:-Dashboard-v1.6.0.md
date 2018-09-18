@@ -23,13 +23,13 @@
 * [ONAP head commit is failing builds and deployments](https://github.com/crosscloudci/crosscloudci/issues/40)
 
 ### What's Next: 
-* Publish documentation on how to add new projects to cncf.ci
-* Update Kubernetes release version, as needed
-* Update project release versions, as needed
-* If project build stage fails, then show N/A badges for app-deployment stage
-* [Intro to Cross-cloud CI](https://kccncchina2018english.sched.com/event/FuL2/intro-cncf-cross-cloud-ci-w-watson-vulk-denver-williams-debian?iframe=yes&w=&sidebar=yes&bg=no) and [Deep Dive on how to add a new project to cncf.ci](https://kccncchina2018english.sched.com/event/FuLR/deep-dive-cncf-cross-cloud-ci-w-watson-vulk-denver-williams-debian?iframe=yes&w=&sidebar=yes&bg=no) at KubeCon China
-* Intro to Cross-cloud CI and Deep Dive on how to add a new project to cncf.ci at KubeCon Seattle - pending acceptance
-* Testing Envoy on cncf.ci at EnvoyCon - pending acceptance
+* [Task] Publish documentation on how to add new projects to cncf.ci
+* [Task] Update Kubernetes release version, as needed
+* [Task] Update project release versions, as needed
+* [Feature] If project build stage fails, then show N/A badges for app-deployment stage
+* [Presentations] [Intro to Cross-cloud CI](https://kccncchina2018english.sched.com/event/FuL2/intro-cncf-cross-cloud-ci-w-watson-vulk-denver-williams-debian?iframe=yes&w=&sidebar=yes&bg=no) and [Deep Dive on how to add a new project to cncf.ci](https://kccncchina2018english.sched.com/event/FuLR/deep-dive-cncf-cross-cloud-ci-w-watson-vulk-denver-williams-debian?iframe=yes&w=&sidebar=yes&bg=no) at KubeCon China
+* [Presentations] Intro to Cross-cloud CI and Deep Dive on how to add a new project to cncf.ci at KubeCon Seattle - pending acceptance
+* [Presentations] Testing Envoy on cncf.ci at EnvoyCon - pending acceptance
 
 
 
