@@ -6,6 +6,9 @@
 ### What's New in v1.4.0:
 * Added VMware vSphere to deployments
 
+### Updates: 
+* Project version updates
+
 ### How to Give Feedback:
 * Attend CI Working Group meetings on 4th Tuesday at 11am Pacific
 * Create issues on GitHub: https://github.com/crosscloudci/crosscloudci/issues
