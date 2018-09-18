@@ -8,6 +8,7 @@
 
 ### Updates:
 * Frontend adjustments to footer alignment
+* Project version updates
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 4th Tuesday at 11am Pacific  
