@@ -1,7 +1,7 @@
 # Cross-Cloud CI Dashboard v1.6.0 Release Notes 
 
 ### Release Date: 
-* TBD, Friday, September 21, 2018
+* TBD
 
 ### What's New in v1.6.0:
 * Add Oracle Cloud Infrastructure (OCI) to deployments
