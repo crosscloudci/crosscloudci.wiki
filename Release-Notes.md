@@ -1,6 +1,7 @@
 ### Releases
 
-* Next => [Cross-Cloud Dashboard v1.6.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.6.0)
+* Next => [Cross-Cloud Dashboard v1.7.0]
+* [Cross-Cloud Dashboard v1.6.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.6.0)
 * [Cross-Cloud Dashboard v1.5.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.5.0)
 * [Cross-Cloud Dashboard v1.4.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.4.0)
 * [Cross-Cloud Dashboard v1.3.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.3.0)
