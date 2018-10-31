@@ -5,6 +5,8 @@
 
 ### What's New in v1.6.0:
 * Add Oracle Cloud Infrastructure (OCI) to deployments
+* [Feature] If project build stage fails, then show N/A badges for app-deployment stage
+
 
 ### Updates:
 * Updated release for K8s to v1.12.2
