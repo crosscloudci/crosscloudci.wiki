@@ -17,7 +17,6 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Started effort to support contributions from CNCF project maintainers
 
 ### Updates:
-* Updated release for K8s to v1.13.3
 * Updated releases for CNCF projects
 
 ### How to Give Feedback: 
@@ -39,7 +38,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [Feature] Add Kubernetes Release selector with Head Release in Test Environment
 * [Feature] Sort Projects by CNCF Maturity Levels + Alpha ordering
 * [Task] Start publishing documentation on "How to add new projects to cncf.ci"
-* [Task] Update Kubernetes release version, as needed
+* [Task] Update Kubernetes release version to v1.13.3
 * [Task] Update project release versions, as needed
 * [Task] Resolve ONAP head commit issues
 * [Presentations] KubeCon+CloudNativeCon EU [Intro to CNCF CI] and [Deep Dive on How to add a new project to CNCF CI]
