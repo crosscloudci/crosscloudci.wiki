@@ -28,9 +28,10 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Connect at [KubeCon+CloudNativeCon EU](https://events.linuxfoundation.org/events/kubecon-cloudnativecon-europe-2019/)
 
 ### Known Issues with v.2.0.1: 
+* Last updated counter displays "null" unexpectedly [#123](https://github.com/crosscloudci/crosscloudci/issues/123)
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
-* [ONAP head commit is failing builds and deployments](https://github.com/crosscloudci/crosscloudci/issues/40)
+* ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
 ### What's Next: 
 * [Feature] Add Kubernetes Release Selector with head release in Test Environment section
