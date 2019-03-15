@@ -1,6 +1,7 @@
 ### Releases
 
-* Next => [CNCF CI Dashboard v2.0.1](https://github.com/crosscloudci/crosscloudci/wiki/CNCF-CI-v2.0.1-Release-Notes)
+* Next => [CNCF CI Dashboard v2.0.2](https://github.com/crosscloudci/crosscloudci/wiki/CNCF-CI-v2.0.2-Release-Notes)
+* [CNCF CI Dashboard v2.0.1](https://github.com/crosscloudci/crosscloudci/wiki/CNCF-CI-v2.0.1-Release-Notes)
 * [CNCF CI Dashboard v2.0.0](https://github.com/crosscloudci/crosscloudci/wiki/CNCF-CI-v2.0.0-Release-Notes)
 * [Cross-Cloud Dashboard v1.6.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.6.0)
 * [Cross-Cloud Dashboard v1.5.0](https://github.com/crosscloudci/crosscloudci/wiki/Release-Notes:-Dashboard-v1.5.0)
