@@ -1,7 +1,7 @@
 DRAFT:
 ---
 
-# CNCF CI Dashboard v2.0.2 Release Notes 
+# CNCF CI Dashboard v2.1.0 Release Notes 
 
 ### V2 Goals:
 
@@ -10,9 +10,9 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Release Date: 
-* Monday, March 18, 2019
+* Thursday, March 21, 2019
 
-### What's New in v2.0.2:
+### What's New in v2.1.0:
 * Added Kubernetes Release Selector dropdown with K8s head release in "Test Environment" section
  [#114](https://github.com/crosscloudci/crosscloudci/issues/114)
 * Updated how to update project details (display name, logo, caption, URL) [#102](https://github.com/crosscloudci/crosscloudci/issues/102)
@@ -32,14 +32,14 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Connect at [Open Networking Summit NA](https://events.linuxfoundation.org/events/open-networking-summit-north-america-2019/) 
 * Connect at [KubeCon+CloudNativeCon EU](https://events.linuxfoundation.org/events/kubecon-cloudnativecon-europe-2019/)
 
-### Known Issues with v.2.0.2: 
+### Known Issues with v.2.1.0: 
 * README and FAQ to be updated on all repos
 * Footer cuts off in landscape mode
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
 ### What's Next: 
 * [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
-* [Feature] Add Arm support to CNCF Projects' build and app deploy stages [#133](https://github.com/crosscloudci/crosscloudci/issues/133), [#134](https://github.com/crosscloudci/crosscloudci/issues/134), [#135](https://github.com/crosscloudci/crosscloudci/issues/135), [#136](https://github.com/crosscloudci/crosscloudci/issues/136), [#137](https://github.com/crosscloudci/crosscloudci/issues/137)
+* [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
 * [Feature] Add sub-headers to display projects by CNCF maturity levels + alpha ordering
 * [Task] Start publishing documentation on "How to add new projects to cncf.ci"
 * [Task] Change how release details, build status, deployment status are updated
