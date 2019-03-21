@@ -16,9 +16,11 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Added Kubernetes Release Selector dropdown with K8s head release in "Test Environment" section
  [#114](https://github.com/crosscloudci/crosscloudci/issues/114)
 * Updated how to update project details (display name, logo, caption, URL) [#102](https://github.com/crosscloudci/crosscloudci/issues/102)
+* Created CONTRIBUTING.md with steps to update project details (display name, logo, caption, URL) [#132](https://github.com/crosscloudci/crosscloudci/issues/132)
 * Resolved issue with "Last updated" counter displaying "null" unexpectedly [#123](https://github.com/crosscloudci/crosscloudci/issues/123)
 * Resolved vulnerabilities on ci-dashboard
 * Resolved vulnerabilities on ci status repo 
+* Resolved vulnerabilities on onap-ciservice
 * Updated CNCF project stable releases
 
 
