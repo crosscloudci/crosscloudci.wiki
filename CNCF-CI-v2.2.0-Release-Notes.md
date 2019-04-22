@@ -1,6 +1,3 @@
-DRAFT:
----
-
 # CNCF CI Dashboard v2.2.0 Release Notes 
 
 ### V2 Goals:
@@ -10,7 +7,7 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Release Date: 
-* Thursday, April 18, 2019
+* Monday, April 22, 2019
 
 ### What's New in v2.2.0:
 * [Feature] Add Kubernetes Release Selector dropdown with K8s Stable and head releases in "Test Environment" section
