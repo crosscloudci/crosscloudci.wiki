@@ -15,8 +15,8 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### What's New in v2.2.0:
 * [Feature] Add Kubernetes Release Selector dropdown with K8s Stable and head releases in "Test Environment" section
  [#114](https://github.com/crosscloudci/crosscloudci/issues/114)
+* Styling updates [#139](https://github.com/crosscloudci/crosscloudci/issues/139)
 * Updated CNCF project stable releases
-
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 4th Tuesdays at 11am Pacific Time 
