@@ -13,7 +13,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Monday, May 6, 2019
 
 ### What's New in v2.3.0:
-* * [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
+* [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
 * [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
 * [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
 
