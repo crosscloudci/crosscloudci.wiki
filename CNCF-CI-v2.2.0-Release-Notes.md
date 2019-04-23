@@ -24,12 +24,11 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Follow on Twitter: [https://twitter.com/cncfci](https://twitter.com/cncfci)
 * Connect at [KubeCon+CloudNativeCon EU](https://events.linuxfoundation.org/events/kubecon-cloudnativecon-europe-2019/)
 
-### Known Issues with v.2.1.0: 
+### Known Issues with v.2.2.0: 
 * README and FAQ to be updated on all repos
-* Footer cuts off in landscape mode
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
-### What's Next: 
+### What's Next in v2.3.0: 
 * [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
 * [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
 * [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
@@ -41,7 +40,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### Roadmap:
 * https://github.com/crosscloudci/crosscloudci/blob/master/ROADMAP.md
 
-### In the backlog:
+### Later/In the backlog:
 * [Feature] Add sub-headers to display projects by CNCF maturity levels + alpha ordering [#120](https://github.com/crosscloudci/crosscloudci/issues/120)
 * [Task] Change how release details, build status, deployment status are updated
 * [Task] Update project release versions, as needed
