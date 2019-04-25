@@ -1,6 +1,3 @@
-DRAFT
----
-
 # CNCF CI Dashboard v2.3.0 Release Notes 
 
 ### V2 Goals:
@@ -10,18 +7,18 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Target Release Date:
-* Monday, May 6, 2019
+* Thursday, April 25, 2019
 
 ### What's New in v2.3.0:
 * [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
-* [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
-* [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
 
 ### Known Issues with v.2.3.0: 
 * README and FAQ to be updated on all repos
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
 ### What's Next in v2.4.0: 
+* [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
+* [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
 * [Feature] Add Arm support to CNCF Incubating project: Fluentd [#136](https://github.com/crosscloudci/crosscloudci/issues/136)
 * [Feature] Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [Task] Update Kubernetes release version to v1.14 [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
