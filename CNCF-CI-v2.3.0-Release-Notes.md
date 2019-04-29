@@ -11,6 +11,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 
 ### What's New in v2.3.0:
 * [Feature] Added Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
+* [Bug fix] Update URLs for all logos -- logos were reorganized upstream [# 90](https://github.com/crosscloudci/ci-dashboard/issues/90)
 
 ### Known Issues with v.2.3.0: 
 * README and FAQ to be updated on all repos
