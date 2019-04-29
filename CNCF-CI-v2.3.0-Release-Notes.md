@@ -6,11 +6,11 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
-### Target Release Date:
-* Thursday, April 25, 2019
+### Release Date:
+* Monday, April 29, 2019
 
 ### What's New in v2.3.0:
-* [Feature] Add Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
+* [Feature] Added Arm support to Kubernetes Stable and head clusters [#126](https://github.com/crosscloudci/crosscloudci/issues/126)
 
 ### Known Issues with v.2.3.0: 
 * README and FAQ to be updated on all repos
