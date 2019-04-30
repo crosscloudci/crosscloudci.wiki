@@ -24,7 +24,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [Feature] Add Arm support to CNCF Graduated project: Fluentd [#136](https://github.com/crosscloudci/crosscloudci/issues/136)
 * [Feature] Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [Task] Update Kubernetes release version to v1.14 [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
-* [Presentations] KubeCon+CloudNativeCon EU [Intro to CNCF CI](https://sched.co/MPhL) and [Deep Dive on How to add a new project to CNCF CI](https://sched.co/MPj8)
+* [Presentations] KubeCon+CloudNativeCon EU [Intro to CNCF CI](https://sched.co/MPhL) and [Deep Dive on Adding Arm support to cncf.ci](https://sched.co/MPj8)
 
 ### Later/In the backlog:
 * [Feature] Add sub-headers to display projects by CNCF maturity levels + alpha ordering [#120](https://github.com/crosscloudci/crosscloudci/issues/120)
