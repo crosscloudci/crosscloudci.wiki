@@ -14,6 +14,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [Bug fix] Update URLs for all logos -- logos were reorganized upstream [# 90](https://github.com/crosscloudci/ci-dashboard/issues/90)
 
 ### Known Issues with v.2.3.0: 
+* Kubernetes Stable release needs updated (after implementing kubeadm)
 * README and FAQ to be updated on all repos
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
