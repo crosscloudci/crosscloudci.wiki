@@ -10,18 +10,22 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Target Release Date:
-* Wednesday, May 8, 2019
+* Monday, May 13, 2019
 
 ### What's New in v2.4.0:
 * [Feature] Add Arm support to CNCF Graduated project: CoreDNS [#133](https://github.com/crosscloudci/crosscloudci/issues/133)
-* [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
-* [Feature] Add Arm support to CNCF Graduated project: Fluentd [#136](https://github.com/crosscloudci/crosscloudci/issues/136)
+* [Styling] Update DESKTOP Test Environment dropdown to include a label, checkmark, and light grey hover [#139](https://github.com/crosscloudci/crosscloudci/issues/139)
+* [Styling] Adjust height of footer [#139](https://github.com/crosscloudci/crosscloudci/issues/139)
 
 ### Known Issues with v.2.4.0: 
+* Kubernetes Stable release version needs updated *after* kubeadm is implemented [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
 * README and FAQ to be updated on all repos
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
-### What's Next in v2.5.0: 
+### What's Next in v2.4.1+: 
+* [Feature] Add Arm support to CNCF Graduated project: Prometheus [#135](https://github.com/crosscloudci/crosscloudci/issues/135)
+* [Feature] Add Arm support to CNCF Graduated project: Fluentd [#136](https://github.com/crosscloudci/crosscloudci/issues/136)
+* [Feature] Add Arm support to CNCF Graduated project: Envoy [#134](https://github.com/crosscloudci/crosscloudci/issues/134)
 * [Feature] Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [Task] Update Kubernetes release version to v1.14 [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
 * [Presentations] KubeCon+CloudNativeCon EU [Intro to CNCF CI](https://sched.co/MPhL) and [Deep Dive on How to add a new project to CNCF CI](https://sched.co/MPj8)
