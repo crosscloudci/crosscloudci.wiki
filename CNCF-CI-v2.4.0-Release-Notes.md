@@ -28,9 +28,12 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [Presentations] KubeCon+CloudNativeCon EU [Intro to CNCF CI](https://sched.co/MPhL) and [Deep Dive on How to add a new project to CNCF CI](https://sched.co/MPj8)
 
 ### Later/In the backlog:
-* [Task] Change how release details, build status, deployment status are updated
+* [EPIC] Add support for external contributions to cncf.ci to accelerate adding + maintaining projects
+  * [Task] Change how release details, build status, deployment status are updated
+  * [Task] Add support for external contributions of end-to-end tests
+  * [Task] Start publishing documentation on "How to add new projects to cncf.ci"
+* [Task] Add + maintain Graduated and Incubating projects
 * [Task] Update project release versions, as needed
-* [Task] Start publishing documentation on "How to add new projects to cncf.ci"
 * [Task] Resolve ONAP head commit issues
 * [Feature] Add sub-headers to display projects by CNCF maturity levels + alpha ordering [#120](https://github.com/crosscloudci/crosscloudci/issues/120)
 * [Feature] Add Stateful URLs per Test Environment [#142](https://github.com/crosscloudci/crosscloudci/issues/142)
