@@ -6,7 +6,7 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
-### Target Release Date:
+### Release Date:
 * Saturday, June 8, 2019
 
 ### What's New in v2.4.1:
