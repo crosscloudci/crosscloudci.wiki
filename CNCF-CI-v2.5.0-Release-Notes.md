@@ -1,6 +1,3 @@
-DRAFT:
----
-
 # CNCF CI Dashboard v2.5.0 Release Notes 
 
 ### V2 Goals:
