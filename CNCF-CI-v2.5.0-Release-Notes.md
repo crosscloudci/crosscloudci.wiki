@@ -20,6 +20,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 
 ### What's Next in v3.0.0+: 
 * Resolve disabled git mirroring in Gitlab - caused by expired Enterprise license [#149](https://github.com/crosscloudci/crosscloudci/issues/149)
+* [External Contributions] EPIC - Create Integrations w/ external systems to retrieve build details for cncf.ci [#104](https://github.com/crosscloudci/crosscloudci/issues/104)
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [CI Refactor] Update Provision Hardware Stage [#148](https://github.com/crosscloudci/crosscloudci/issues/148)
 * [CI Refactor] Initial K8s Infrastructure provisioning stage [#160](https://github.com/crosscloudci/crosscloudci/issues/160)
@@ -28,14 +29,12 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Deprecate [cross-cloud K8s provisioner](https://github.com/crosscloudci/cross-cloud)
 
 
-
 ### Later/In the backlog:
-* [Task] Change how build status, deployment status are updated on cncf.ci
-* [Task] Update project release versions, as needed
-* [Task] Continue publishing documentation on "How to add new projects to cncf.ci"
+* [External Contributions] Change how app deployment status is updated on cncf.ci [#105](https://github.com/crosscloudci/crosscloudci/issues/105)
+* [External Contributions] Continue publishing documentation on "How to add new projects to cncf.ci"
 * [Task] Resolve ONAP head commit issues
 * [Feature] Add Stateful URLs per Test Environment [#142](https://github.com/crosscloudci/crosscloudci/issues/142)
-* [Styling] Separate dropdowns for Kubernetes releases and Architecture in Test Environment
+* [Feature] Separate dropdowns for Kubernetes releases and Architecture in Test Environment
 
 ### Roadmap:
 * https://github.com/crosscloudci/crosscloudci/blob/master/ROADMAP.md
