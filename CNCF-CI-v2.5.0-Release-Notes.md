@@ -12,7 +12,6 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### What's New in v2.5.0:
 * [External Contributions] Change where existing release details (stable release/head commit) are retrieved for cncf.ci [#103](https://github.com/crosscloudci/crosscloudci/issues/103)
 * [CI Refactor] Support different cncf.ci environments for each project configuration [#159](https://github.com/crosscloudci/crosscloudci/issues/159)
-* [CI Refactor] Update Provision Hardware Stage [#148](https://github.com/crosscloudci/crosscloudci/issues/148)
 * [Feature] Add sub-headers to display projects by CNCF maturity levels + alpha ordering [#120](https://github.com/crosscloudci/crosscloudci/issues/120)
 
 ### Known Issues with v.2.5.0: 
@@ -22,6 +21,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### What's Next in v3.0.0+: 
 * Resolve disabled git mirroring in Gitlab - caused by expired Enterprise license [#149](https://github.com/crosscloudci/crosscloudci/issues/149)
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
+* [CI Refactor] Update Provision Hardware Stage [#148](https://github.com/crosscloudci/crosscloudci/issues/148)
 * [CI Refactor] Initial K8s Infrastructure provisioning stage [#160](https://github.com/crosscloudci/crosscloudci/issues/160)
 * [CI Refactor] Add Arm support to kubespray [#157](https://github.com/crosscloudci/crosscloudci/issues/157)
 * [Task] Update Kubernetes release version to v1.14+ [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
