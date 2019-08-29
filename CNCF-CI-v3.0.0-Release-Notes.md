@@ -32,9 +32,10 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 
 ### Later/In the backlog:
 * [Adding new Project] Create project-configuration and GitLab project for Jaeger [#185](https://github.com/crosscloudci/crosscloudci/issues/185)
-[Adding new Project] Create project-configuration and GitLab project for Vitess [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
-[Adding new Project] Create project-configuration and GitLab project for NATS [#183](https://github.com/crosscloudci/crosscloudci/issues/183)
+* [Adding new Project] Create project-configuration and GitLab project for Vitess [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
+* [Adding new Project] Create project-configuration and GitLab project for NATS [#183](https://github.com/crosscloudci/crosscloudci/issues/183)
 * [Adding new project] Continue publishing documentation on "How to add new projects to cncf.ci"
+* [Adding new project] Add end-to-end tests
 * [Enhancement] clicking on Build Status badge should redirect user to Build job on Travis CI [#182](https://github.com/crosscloudci/crosscloudci/issues/182)
 * [Task] Resolve ONAP head commit issues
 
