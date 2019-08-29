@@ -16,7 +16,6 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [External Contributions] EPIC - Create Integrations w/ external systems to retrieve build details for cncf.ci [#104](https://github.com/crosscloudci/crosscloudci/issues/104)
 * EPIC - Add "Linkerd 2.x" to cncf.ci [#151](https://github.com/crosscloudci/crosscloudci/issues/151)
 * [Adding new project] add Linkerd 2.x Project & Release details [#172](https://github.com/crosscloudci/crosscloudci/issues/172)
-* [Adding new project] add Linkerd 2.x release details [#173](https://github.com/crosscloudci/crosscloudci/issues/173)
 * [Adding new project] EPIC: add Linkerd 2.x build details [#174](https://github.com/crosscloudci/crosscloudci/issues/174)
 * [Adding new project] External builds: Initial CI Proxy with end point returning mock build status for a commit ref or tag  [#176](https://github.com/crosscloudci/crosscloudci/issues/176)
 * [Adding new projects] External builds: Create an external Plugin for Travis CI [#177](https://github.com/crosscloudci/crosscloudci/issues/177)
