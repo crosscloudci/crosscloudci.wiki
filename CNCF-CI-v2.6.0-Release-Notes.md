@@ -34,20 +34,18 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### What's Next in v3.0.0+: 
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [CI Refactor] Create a cncf.ci K8s-infra provisioning CLI tool [#154](https://github.com/crosscloudci/crosscloudci/issues/154)
-* [CI Refactor] Create a kubespray plugin for the cncf.ci K8s provisioning wrapper [#155](https://github.com/crosscloudci/crosscloudci/issues/155)
-* [Task] Update Kubernetes release version to latest Stable [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
+* [CI Refactor] Create a kubespray plugin for the cncf.ci K8s-infra provisioning CLI tool [#155](https://github.com/crosscloudci/crosscloudci/issues/155)
 * [CI Refactor] Enable new Test Environment provisioning (and disable [cross-cloud K8s provisioner](https://github.com/crosscloudci/cross-cloud)) [#181](https://github.com/crosscloudci/crosscloudci/issues/181)
-
+* [CI Refactor] Update Kubernetes release version to latest Stable [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
 * [Adding new project] add Linkerd 2.x app deploy details [#175](https://github.com/crosscloudci/crosscloudci/issues/175)
 
 ### Later/In the backlog:
 * [CI Refactor] Create a kind plugin for the cncf.ci K8s provisioning wrapper (secondary) [#158](https://github.com/crosscloudci/crosscloudci/issues/158)
-* [External Contributions] Change how app deployment status is updated on cncf.ci [#105](https://github.com/crosscloudci/crosscloudci/issues/105)
-* [External Contributions] Continue publishing documentation on "How to add new projects to cncf.ci"
-* [Task] Resolve ONAP head commit issues
+* [Adding new project] Continue publishing documentation on "How to add new projects to cncf.ci"
 * [Feature] Add Stateful URLs per Test Environment [#142](https://github.com/crosscloudci/crosscloudci/issues/142)
 * [Enhancement] select Test Environment configuration using radio button controls on cncf.ci [#186](https://github.com/crosscloudci/crosscloudci/issues/186)
 * [Enhancement] clicking on Build Status badge should redirect user to Build job on Travis CI [#182](https://github.com/crosscloudci/crosscloudci/issues/182)
+* [Task] Resolve ONAP head commit issues
 
 ### Roadmap:
 * https://github.com/crosscloudci/crosscloudci/blob/master/ROADMAP.md
