@@ -1,6 +1,3 @@
-DRAFT - current status: in QA
----
-
 # CNCF CI Dashboard v2.6.0 Release Notes 
 
 ### V2 Goals:
@@ -10,7 +7,7 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Release Date:
-* Thursday, August 29, 2019
+* Wednesday, September 4th, 2019
 
 ### What's New in v2.6.0:
 * [External Contributions] EPIC - Create Integrations w/ external systems to retrieve build details for cncf.ci [#104](https://github.com/crosscloudci/crosscloudci/issues/104)
@@ -21,9 +18,6 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [Adding new projects] External builds: Create an external Plugin for Travis CI [#177](https://github.com/crosscloudci/crosscloudci/issues/177)
 * [Adding new project] External builds: Create Integration with Linkerd2 Travis CI system [#178](https://github.com/crosscloudci/crosscloudci/issues/178)
 * [Documentation] Create a functional block diagram of cncf.ci [#180](https://github.com/crosscloudci/crosscloudci/issues/180)
-* [CI Refactor] Update Provision Hardware Stage [#148](https://github.com/crosscloudci/crosscloudci/issues/148)
-* [CI Refactor] Initial K8s Infrastructure provisioning stage [#160](https://github.com/crosscloudci/crosscloudci/issues/160)
-* [CI Refactor] Add Arm support to kubespray [#157](https://github.com/crosscloudci/crosscloudci/issues/157)
 * [Software updates] Update Ruby on Frontend https://github.com/crosscloudci/ci-dashboard [#161](https://github.com/crosscloudci/crosscloudci/issues/161)
 
 ### Known Issues with v.2.6.0: 
