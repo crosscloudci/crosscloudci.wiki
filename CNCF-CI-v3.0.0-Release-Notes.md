@@ -10,7 +10,7 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Release Date: TBD
-* Wednesday, September 18, 2019
+* Wednesday, October 9, 2019
 
 ### What's New in v3.0.0:
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
@@ -18,7 +18,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [CI Refactor] Create a kubespray plugin for the cncf.ci K8s-infra provisioning CLI tool [#155](https://github.com/crosscloudci/crosscloudci/issues/155)
 * [CI Refactor] Enable new Test Environment provisioning (and disable [cross-cloud K8s provisioner](https://github.com/crosscloudci/cross-cloud)) [#181](https://github.com/crosscloudci/crosscloudci/issues/181)
 * [CI Refactor] Update Kubernetes release version to latest Stable [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
-* [Enhancement] select Test Environment configuration using radio button controls on cncf.ci [#186](https://github.com/crosscloudci/crosscloudci/issues/186)
+
 
 ### Known Issues with v3.0.0:
 * README and FAQ to be updated on all repos
