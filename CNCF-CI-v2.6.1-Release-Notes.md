@@ -1,6 +1,3 @@
-DRAFT - current status: in QA
----
-
 # CNCF CI Dashboard v2.6.1 Release Notes 
 
 ### V2 Goals:
@@ -9,8 +6,8 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
-### Release Date: TBD
-* Tuesday, October 1, 2019
+### Release Date:
+* Wednesday, October 2, 2019
 
 ### What's New in v2.6.1:
 * [Enhancement] select Test Environment configuration using radio button controls on cncf.ci [#186](https://github.com/crosscloudci/crosscloudci/issues/186)
