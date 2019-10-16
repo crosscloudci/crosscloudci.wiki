@@ -10,15 +10,12 @@ V2 of the CNCF CI status dashboard -- cncf.ci -- will provide a third party vali
 Upcoming iterations of the CNCF CI status dashboard will focus on supporting a sustainable and scalable project ecosystem. To accelerate adding & maintaining projects on cncf.ci, the status dashboard will integrate with a project’s existing CI System and accept contributions from CNCF project maintainers. 
 
 ### Release Date: TBD
-* Wednesday, October 9, 2019
+* Wednesday, October 16, 2019
 
 ### What's New in v3.0.0:
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
-* [CI Refactor] Create a cncf.ci K8s-infra provisioning CLI tool [#154](https://github.com/crosscloudci/crosscloudci/issues/154)
-* [CI Refactor] Create a kubespray plugin for the cncf.ci K8s-infra provisioning CLI tool [#155](https://github.com/crosscloudci/crosscloudci/issues/155)
 * [CI Refactor] Enable new Test Environment provisioning (and disable [cross-cloud K8s provisioner](https://github.com/crosscloudci/cross-cloud)) [#181](https://github.com/crosscloudci/crosscloudci/issues/181)
 * [CI Refactor] Update Kubernetes release version to latest Stable [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
-
 
 ### Known Issues with v3.0.0:
 * README and FAQ to be updated on all repos
@@ -26,6 +23,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * Resolve disabled git mirroring in Gitlab - caused by expired Enterprise license [#149](https://github.com/crosscloudci/crosscloudci/issues/149)
 
 ### What's Next in v3.1.0+: 
+* [Adding new project] Add Graduated project to Test Environment on cncf.ci: Containerd [#150](https://github.com/crosscloudci/crosscloudci/issues/150)
 * [Adding new project] add Linkerd 2.x app deploy details [#175](https://github.com/crosscloudci/crosscloudci/issues/175)
 * [Feature] Add Stateful URLs per Test Environment [#142](https://github.com/crosscloudci/crosscloudci/issues/142)
 * [CI Refactor] Create a kind plugin for the cncf.ci K8s provisioning wrapper (secondary) [#158](https://github.com/crosscloudci/crosscloudci/issues/158)
