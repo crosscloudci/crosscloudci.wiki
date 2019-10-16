@@ -16,6 +16,8 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * [EPIC] CI Refactor: Add support to use kubeadm for bootstrapping K8s clusters on Packet [#100](https://github.com/crosscloudci/crosscloudci/issues/100)
 * [CI Refactor] Enable new Test Environment provisioning (and disable [cross-cloud K8s provisioner](https://github.com/crosscloudci/cross-cloud)) [#181](https://github.com/crosscloudci/crosscloudci/issues/181)
 * [CI Refactor] Update Kubernetes release version to latest Stable [#138](https://github.com/crosscloudci/crosscloudci/issues/138)
+* Software updates
+
 
 ### Known Issues with v3.0.0:
 * README and FAQ to be updated on all repos
