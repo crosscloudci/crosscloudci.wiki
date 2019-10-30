@@ -19,7 +19,7 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 * README and FAQ to be updated on all repos
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
 
-### What's Next in v3.0.1+: 
+### What's Next in v3.1.1+: 
 * [Adding new project] Continue publishing documentation on "How to add new projects to cncf.ci"
 * [Adding new project] Add Graduated project name and logo to Test Environment on cncf.ci: Containerd [#150](https://github.com/crosscloudci/crosscloudci/issues/150)
 * [Adding new Project] Add Vitess's project, release details and build status results w/ Travis CI integration [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
