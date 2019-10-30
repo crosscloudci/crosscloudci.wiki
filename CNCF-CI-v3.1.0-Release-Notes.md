@@ -18,27 +18,27 @@ Upcoming iterations of the CNCF CI status dashboard will focus on supporting a s
 ### Known Issues with v3.1.0:
 * README and FAQ to be updated on all repos
 * ONAP head commit is failing builds and deployments [#40](https://github.com/crosscloudci/crosscloudci/issues/40)
-* Resolve disabled git mirroring in Gitlab - caused by expired Enterprise license [#149](https://github.com/crosscloudci/crosscloudci/issues/149)
 
 ### What's Next in v3.0.1+: 
 * [Adding new project] Continue publishing documentation on "How to add new projects to cncf.ci"
 * [Adding new project] Add Graduated project name and logo to Test Environment on cncf.ci: Containerd [#150](https://github.com/crosscloudci/crosscloudci/issues/150)
-* [Adding new Project] Add Vitess's project, release details and build status results [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
-* [Adding new Project] Add NATS's project, release details and build status results [#183](https://github.com/crosscloudci/crosscloudci/issues/183)
-* [Adding new project] add Linkerd 2.x app deploy details [#175](https://github.com/crosscloudci/crosscloudci/issues/175)
+* [Adding new Project] Add Vitess's project, release details and build status results w/ Travis CI integration [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
+* [Adding new Project] Add NATS's project, release details and build status results w/ GitHub Actions (TBD) [#183](https://github.com/crosscloudci/crosscloudci/issues/183)
+* [Adding new project] add Linkerd 2.x app deploy details (TBD) [#175](https://github.com/crosscloudci/crosscloudci/issues/175)
 * [Feature] Add Stateful URLs per Test Environment [#142](https://github.com/crosscloudci/crosscloudci/issues/142)
 * [CI Refactor] Create a kind plugin for the cncf.ci K8s provisioning wrapper (secondary) [#158](https://github.com/crosscloudci/crosscloudci/issues/158)
 
 ### Later/In the backlog:
-* [Adding new Project] Create project-configuration and GitLab project for Jaeger [#185](https://github.com/crosscloudci/crosscloudci/issues/185)
-* [Adding new Project] Create project-configuration and GitLab project for Vitess [#184](https://github.com/crosscloudci/crosscloudci/issues/184)
-* [Adding new Project] Create project-configuration and GitLab project for NATS [#183](https://github.com/crosscloudci/crosscloudci/issues/183)
-* [Adding new project] Add end-to-end tests
+* [Adding new project] Add end-to-end test results to "Test" column on cncf.ci
 * [Enhancement] clicking on Build Status badge should redirect user to Build job on Travis CI [#182](https://github.com/crosscloudci/crosscloudci/issues/182)
 * [Task] Resolve ONAP head commit issues
 
 ### Roadmap:
 * https://github.com/crosscloudci/crosscloudci/blob/master/ROADMAP.md
+
+### KubeCon NA 2019: 
+* Intro: CNCF CI - Tuesday, November 19 • 4:25pm - 5:00pm https://sched.co/UajL
+* Deep Dive: CNCF CI - Wednesday, November 20 • 10:55am - 11:30am https://sched.co/UahV
 
 ### How to Give Feedback: 
 * Attend CI Working Group meetings on 4th Tuesdays at 11am Pacific Time 
